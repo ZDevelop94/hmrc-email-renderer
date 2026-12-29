@@ -854,7 +854,7 @@ object TemplateParams {
       "crs_fatca_add_fi_user" -> Map(
         "contactName"      -> "Ashley Smith",
         "businessName"     -> "UserBusinessName",
-        "reportingName"    -> "FIName",
+        "reportingName"    -> "FI Name",
         "reportingFIName"  -> "reporting FI Name",
         "sendingCompanyIN" -> "1234567890"
       ),
